@@ -2,7 +2,7 @@
 
 **Cybersecurity & Cloud Computing engineering student** at ENSAM Casablanca, focused on offensive security, detection engineering, and cloud security.
 
-I'm currently looking for a **PFA internship** in cybersecurity (pentest / SOC / cloud security).
+I'm currently looking for a **PFE internship** in cybersecurity (pentest / SOC / cloud security).
 
 ## 🔍 What I work on
 
